@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@import 'animate.css';
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&display=swap');
+
+@theme{
+   
+    --font-Inter:"Inter", sans-serif;
+    --color-gray:#000000;
+    --color-secend:rgba(0, 0, 0, 0.6);
+    --color-border:rgba(0, 0, 0, 0.1);
+}
